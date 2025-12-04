@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OWL AI - Learn. Intern. Grow. A student-led edtech initiative offering virtual internships and career opportunities.">
+    <title>OWL AI - Learn. Intern. Grow.</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Three.js Background Container -->
+    <div id="three-background"></div>
+
+    <!-- Floating CTA Button -->
+    <a href="https://forms.gle/PyWMRyXkN5JTFLDk8" target="_blank" class="floating-cta" aria-label="Apply Now">
+        <i class="fas fa-rocket"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <img src="logo.png" alt="OWL AI Logo">
+                    <span>OWL AI</span>
+                </a>
+                
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#internships" class="nav-link">Internships</a></li>
+                    <li><a href="#benefits" class="nav-link">Benefits</a></li>
+                    <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="https://forms.gle/PyWMRyXkN5JTFLDk8" target="_blank" class="btn btn-primary">Apply Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Learn.</span> 
+                    <span class="gradient-text">Intern.</span> 
+                    <span class="gradient-text">Grow.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Driven by students, empowered by Overload Ware Labs AI, 
+                    and envisioned by founder <strong>V.V. Pabboji</strong> (Vishnu Vardhan Pabboji).
+                </p>
+                <p class="hero-description">
+                    A student-led edtech mini startup redefining how students and freshers gain real-world experience through certified virtual internships.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                        <span class="stat-number" data-count="1000">0</span>
+                        <span class="stat-label">Interns Joined</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">Domains</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                        <span class="stat-number" data-count="100">0</span>
+                        <span class="stat-label">% Remote</span>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="https://forms.gle/PyWMRyXkN5JTFLDk8" target="_blank" class="btn btn-primary btn-large">
+                        <i class="fas fa-rocket"></i> Apply for Internship
+                    </a>
+                    <a href="#about" class="btn btn-secondary btn-large">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About <span class="gradient-text">OWL AI</span></h2>
+                <p class="section-subtitle">Building India's largest free coding and career community</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-right">
+                    <div class="about-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To make quality learning, practical exposure, and career opportunities accessible and affordable for every learner.</p>
+                </div>
+                
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="about-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Driven</h3>
+                    <p>A thriving community of over 1000 students and counting, working together to build one of India's biggest free coding and career communities.</p>
+                </div>
+                
+                <div class="about-card" data-aos="fade-left" data-aos-delay="200">
+                    <div class="about-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Real Experience</h3>
+                    <p>Self-paced learning modules with real, project-based tasks. No boring lectures—just practical skills with real industry-style assignments.</p>
+                </div>
+            </div>
+            
+            <div class="what-we-offer" data-aos="fade-up">
+                <h3 class="subsection-title">What We Offer</h3>
+                <div class="offer-grid">
+                    <div class="offer-item" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-laptop-code"></i>
+                        <p>Self-paced learning with project-based tasks</p>
+                    </div>
+                    <div class="offer-item" data-aos="zoom-in" data-aos-delay="150">
+                        <i class="fas fa-project-diagram"></i>
+                        <p>Hands-on projects in various domains</p>
+                    </div>
+                    <div class="offer-item" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fas fa-award"></i>
+                        <p>Verified internship certificates</p>
+                    </div>
+                    <div class="offer-item" data-aos="zoom-in" data-aos-delay="250">
+                        <i class="fas fa-briefcase"></i>
+                        <p>Placement support through HR network</p>
+                    </div>
+                    <div class="offer-item" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fas fa-user-friends"></i>
+                        <p>Growing community of 1000+ students</p>
+                    </div>
+                    <div class="offer-item" data-aos="zoom-in" data-aos-delay="350">
+                        <i class="fas fa-graduation-cap"></i>
+                        <p>Affordable courses and training programs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Program Section -->
+    <section id="internships" class="section internships">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Internship <span class="gradient-text">Program</span></h2>
+                <p class="section-subtitle">4 Weeks | Remote & Flexible | Task-Based</p>
+            </div>
+            
+            <div class="internship-domains">
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="50">
+                    <div class="domain-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p class="stipend-badge"><i class="fas fa-money-bill-wave"></i> With Stipend</p>
+                    <p>Complete outreach tasks and earn while you learn</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="domain-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Data Analyst</h3>
+                    <p>Master data analysis and visualization techniques</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="150">
+                    <div class="domain-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI/ML Researcher</h3>
+                    <p>Explore artificial intelligence and machine learning</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="domain-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python Developer</h3>
+                    <p>Build applications with Python programming</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="250">
+                    <div class="domain-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Full Stack Developer</h3>
+                    <p>Master both frontend and backend development</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="domain-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>Frontend Developer</h3>
+                    <p>Create stunning user interfaces and experiences</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="350">
+                    <div class="domain-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>UI/UX Designer</h3>
+                    <p>Design beautiful and intuitive user experiences</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="domain-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3>Data Structures & Algorithms</h3>
+                    <p>Strengthen your problem-solving skills</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="450">
+                    <div class="domain-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Java Developer</h3>
+                    <p>Build enterprise-level applications with Java</p>
+                </div>
+                
+                <div class="domain-card" data-aos="flip-left" data-aos-delay="500">
+                    <div class="domain-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cyber Security Analyst</h3>
+                    <p>Learn to protect systems and data from threats</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="section benefits">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Your <span class="gradient-text">Benefits</span></h2>
+                <p class="section-subtitle">What you get when you join OWL AI</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certificate of Completion</h3>
+                    <p>A verified certificate for a minimal processing fee of <strong>₹39</strong>. Issued only after genuine submission of your work.</p>
+                </div>
+                
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="benefit-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Learn by Doing</h3>
+                    <p>No boring lectures. Gain practical skills with real industry-style assignments and hands-on projects.</p>
+                </div>
+                
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="benefit-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>100% Remote</h3>
+                    <p>Complete your tasks from anywhere, on your own schedule. Fully flexible and self-paced learning.</p>
+                </div>
+                
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="benefit-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Verified Credentials</h3>
+                    <p>Your certificate is genuine and verifiable, adding real value to your professional profile.</p>
+                </div>
+                
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="benefit-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Future Opportunities</h3>
+                    <p>Top performers may be considered for paid roles up to <strong>6 LPA</strong> once OWL AI formally registers as a company.</p>
+                </div>
+            </div>
+            
+            <div class="why-choose-us" data-aos="fade-up">
+                <h3 class="subsection-title">Why Choose Us?</h3>
+                <div class="reasons-grid">
+                    <div class="reason-card" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-trophy"></i>
+                        <h4>Proven Track Record</h4>
+                        <p>We issued over <strong>1000 offer letters</strong> in the last recruitment drive</p>
+                    </div>
+                    
+                    <div class="reason-card" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fas fa-users"></i>
+                        <h4>Massive Community</h4>
+                        <p>Help us build one of India's largest free coding and career communities</p>
+                    </div>
+                    
+                    <div class="reason-card" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fas fa-star"></i>
+                        <h4>Early Member Recognition</h4>
+                        <p>Be one of the first 1 lakh students to join us and get special recognition</p>
+                    </div>
+                    
+                    <div class="reason-card" data-aos="zoom-in" data-aos-delay="400">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <h4>Earn While You Learn</h4>
+                        <p>Digital Marketing interns receive a stipend upon completing outreach tasks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section how-it-works">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+                <p class="section-subtitle">Your journey in 3 simple steps</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>1. Apply Online</h3>
+                        <p>Fill out our simple registration form to enroll in your desired domain. Choose from 10+ available internship tracks.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>2. Complete Your Task</h3>
+                        <p>Receive your project task, work on it over 4 weeks at your own pace, and submit your project via our portal.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>3. Get Certified</h3>
+                        <p>Receive your verified Certificate of Completion and officially join the OWL AI community with 1000+ members.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collaborate Section -->
+    <section class="section collaborate">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Collaborate <span class="gradient-text">With Us</span></h2>
+                <p class="section-subtitle">Partnership opportunities for companies and trainers</p>
+            </div>
+            
+            <div class="collaborate-grid">
+                <div class="collaborate-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="collaborate-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>For Companies</h3>
+                    <p>Get affordable, high-quality services in UI/UX, Web Development, and Data Science delivered by our pool of trained interns.</p>
+                    <a href="mailto:overloadwarelabsai@gmail.com?subject=Company%20Partnership" class="btn btn-outline">Contact for Partnership</a>
+                </div>
+                
+                <div class="collaborate-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="collaborate-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>For Trainers/Teachers</h3>
+                    <p>Looking for a platform to host your courses? Collaborate with us to reach a wider student audience across India.</p>
+                    <a href="mailto:overloadwarelabsai@gmail.com?subject=Trainer%20Collaboration" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Next Section -->
+    <section class="section whats-next">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">What's <span class="gradient-text">Next?</span></h2>
+                <p class="section-subtitle">We're expanding! Stay tuned for exciting new features</p>
+            </div>
+            
+            <div class="next-grid">
+                <div class="next-card" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Affordable Skill Courses</h3>
+                    <p>Starting at <strong>₹99</strong> in Python, Data Analytics, Power BI & more</p>
+                </div>
+                
+                <div class="next-card" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Hackathons & Challenges</h3>
+                    <p>Coding challenges with exciting rewards and recognition</p>
+                </div>
+                
+                <div class="next-card" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Placement Drives</h3>
+                    <p>Connect with verified HR recruiters from top companies</p>
+                </div>
+                
+                <div class="next-card" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Networking Events</h3>
+                    <p>Exclusive webinars, workshops, and community meetups</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Get answers to common questions</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>Is this internship free?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, the learning and task-based experience is completely free. We only charge a minimal ₹39 fee (₹9 for the offer letter + ₹30 for the certificate) to cover digital automation, processing, and verification, ensuring only serious applicants join.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>Why do you charge a fee at all?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>In our last drive, over 950 students took free offer letters and never submitted tasks. This small fee ensures that our applicants are serious about learning and helps us cover the costs of digital certificate generation and verification.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>Who is eligible to apply?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our internship is open to all college students and recent graduates, primarily from technical backgrounds. No prior experience is required—just enthusiasm to learn!</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>What happens if I don't complete my task?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You will not receive the certificate. We only issue verified certificates to interns who make a genuine submission of their assigned work. This maintains the credibility of our program.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <a href="mailto:overloadwarelabsai@gmail.com">overloadwarelabsai@gmail.com</a>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Hyderabad, India</p>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <a href="https://www.linkedin.com/company/overload-ware-labs-ai" target="_blank">Overload Ware Labs AI</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="OWL AI Logo" class="footer-logo">
+                    <p>Building India's largest free coding and career community</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#internships">Internships</a></li>
+                            <li><a href="#benefits">Benefits</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#how-it-works">How It Works</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="https://forms.gle/PyWMRyXkN5JTFLDk8" target="_blank">Apply Now</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/company/overload-ware-labs-ai" target="_blank" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="mailto:overloadwarelabsai@gmail.com" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 OWL AI - Overload Ware Labs AI | A Student-Led EdTech Initiative</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
